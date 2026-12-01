@@ -41,7 +41,7 @@ I'm a **SQL Developer and Data Analyst** with 3+ years of experience in the FinT
 | **Databases** | SQL Server (MSSQL), MySQL, Oracle, DBMS concepts |
 | **Data Analysis** | Pandas, NumPy, Matplotlib, Exploratory Data Analysis (EDA) |
 | **BI and Reporting** | Power BI, DAX, Excel (Pivot Tables, Power Query, Charts, Slicers) |
-| **ETL and Data Work** | ETL processes, data cleaning, data modeling |
+| **ETL and Data Work** | ETL processes, Snowflake, Data Warehousing, data cleaning, data modeling |
 | **Database Development** | Stored procedures, query optimization, performance tuning, indexing |
 | **Tools** | Git, GitHub, Jira, VS Code, MS Office, Linux (Ubuntu), ChatGPT, Microsoft Copilot, Claude |
 | **Core CS** | DBMS, Object-Oriented Programming (OOP), Computer Networks |
