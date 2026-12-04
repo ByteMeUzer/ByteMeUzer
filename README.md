@@ -94,4 +94,4 @@ I'm a **SQL Developer and Data Analyst** with 3+ years of experience in the FinT
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohd-uzer25/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mduzer2001@gmail.com)
 
-⭐ **Open to SQL Developer, Database Developer and Data Analyst roles.**
+⭐ **Open to SQL DEVELOPER DATA ENGINEER ETL & DATA ANALYTICS roles.**
